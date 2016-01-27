@@ -1,7 +1,7 @@
 Cornell Tech Startup Awards are investments in pre-seed stage startups founded by one or more Cornell Tech alums leveraging their academic experience in Startup Studio. Startup Awards help support the full-time effort of propelling a team’s transition from academia to the commercial world.
 
 Teams are awarded investment capital and up to one year of coworking space. Startup Awards are intended for post-graduate startup opportunities that are too early for seed funding and unable to be adequately self-funded.
-* [Startup Awards Thesis]()
+* [Startup Awards thesis]()
 * [Specific award details]()
 * [Rules and eligibility]()
 * [Important dates]()
