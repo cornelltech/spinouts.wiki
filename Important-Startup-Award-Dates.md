@@ -6,9 +6,11 @@
 
 * Startup Award application submission deadline
 
-* Qualification demo during Startup Studio Sprint
+* Interview
 
-* Startup Award decisions will be made following the Startup Studio Sprint and offers will follow
+* Pitch and demo for industry leaders
+
+* Startup Award decisions
 
 * Startup Award recipients are acknowledged during Open Studio
 
