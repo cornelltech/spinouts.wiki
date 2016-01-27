@@ -6,7 +6,7 @@ During the clinic, founders gain access to ready-to-use resources—partly crowd
 
 **See detailed session descriptions by clicking the links below.**
 
-[Session #1: Leap]()
+[Session #1: Leap](https://github.com/cornelltech/Startup-Resources/wiki/Leap)
 
 [Session #2: Viability]()
 
