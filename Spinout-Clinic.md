@@ -10,4 +10,4 @@ During the clinic, founders gain access to ready-to-use resources—partly crowd
 
 [Session #2: Viability](https://github.com/cornelltech/Startup-Resources/wiki/Viability)
 
-[Session #3: Investment]()
+[Session #3: Investment](https://github.com/cornelltech/Startup-Resources/wiki/Investment)
