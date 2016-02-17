@@ -6,7 +6,7 @@ During the clinic, founders gain access to ready-to-use resources—partly crowd
 
 **See detailed session descriptions by clicking the links below.**
 
-**3/02/2016   @ 7pm – 9:00pm** [Session #1: Founding a Company]()
+**3/02/2016   @ 7pm – 9:00pm** [Session #1: Founding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Founding-a-Company)
 
 **3/18/2016  @ 7pm – 9:30pm** [Session #2: Branding a Company]()
 
