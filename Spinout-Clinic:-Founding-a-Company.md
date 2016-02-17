@@ -6,4 +6,4 @@ This session prepares founders for the expectations and dedication required to s
 
 **Location:** Cornell Tech, 3rd floor
 
-**Panelist:** Successful Cornell Tech spin outs companies (TBA)
+**Panelist:** Successful venture capital and angel investor backed Cornell Tech spin outs companies (TBA)
