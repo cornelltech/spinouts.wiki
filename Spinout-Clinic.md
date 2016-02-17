@@ -6,7 +6,15 @@ During the clinic, founders gain access to ready-to-use resources—partly crowd
 
 **See detailed session descriptions by clicking the links below.**
 
-**3/2/2016 @ 7pm – 9pm** [Session #1: Founding a Company]()
+**3/2/2016   @ 7pm – 9:00pm** [Session #1: Founding a Company]()
+
+**3/18/2016  @ 7pm – 9:30pm** [Session #2: Branding a Company]()
+
+**3/24/2016  @ 7pm – 9:00pm** [Session #3: Operating a Company]()
+
+**4/22/2016  @ 7pm – 9:00pm** [Session #4: Funding a Company]()
+
+**5/18/2016  @ 7pm – 9:00pm** [Session #4: Incorporating a Company]()
 
 
 [Session #1: Leap](https://github.com/cornelltech/Startup-Resources/wiki/Leap)
