@@ -9,5 +9,6 @@ Following the discussion, there are one-on-one Action Sessions between participa
 **Location:** Cornell Tech, 3rd floor
 
 **Industry Experts:** 
+
 ** [Red Antler](http://redantler.com/) - brand and design agency
 ** [Version 2.0](http://v2comms.com/) - PR and digital communications agency
