@@ -5,6 +5,7 @@ Throughout the year at Cornell Tech, startups are founded by students, faculty, 
 During the clinic, founders gain access to ready-to-use resources—partly crowd-sourced by Cornell Tech’s community of successful founders—that help founders navigate current decisions. Each session consists of a round table discussion that dives deep into founders’ real-time concerns and decisions. The discussion is led by a Cornell Tech facilitator and industry practitioners. The round table discussion is followed by forward progress sessions, where practitioners who have very specific experience are invited to work with students one-on-one to execute next steps (i.e. legal entity formation, Startup Award application prep, fundraising, etc.). 
 
 **See detailed session descriptions by clicking the links below.**
+
 **3/2/2016 @ 7pm – 9pm**[Session #1: Founding a Company]()
 
 
