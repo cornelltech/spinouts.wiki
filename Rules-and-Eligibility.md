@@ -17,7 +17,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
           * **Impact** - the value and influence that the company will have on people and/or organizations.
           * **Innovation** - invention or creative use of existing technology.
           * **Product** - stage of the team's product upon spinout.
-          * **Funding Potential** - likely that the team will raise seed funding in 6 - 12 months.
+          * **Funding Potential** - likelihood the team will raise seed funding in 6 - 12 months.
 * **Limits on participation** 
      * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
 
