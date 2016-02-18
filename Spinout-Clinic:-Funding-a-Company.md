@@ -1,4 +1,4 @@
-This session provides applicable tools and information to help founders understand how to raise a pre-seed, seed, and Series A funding. Teams learn the inner workings of convertible notes, key terms to expect when raising a qualified (priced) financing round, company valuation, dilution, benefits and concerns of outside capital, and how venture capital firms operate.
+This session provides applicable tools and information to help founders understand how to raise a pre-seed, seed, and Series A funding. Teams learn about the inner workings of convertible notes, key terms to expect when raising a qualified (priced) financing round, company valuation, dilution, benefits and concerns of outside capital, and how venture capital firms operate.
 
 Following the discussion, teams will walk through the Cornell SAFE (convertible note agreement) and a sample Series A term sheet. Teams will also work the Activating Your Network exercise, which is designed to help teams think through sources of investment capital for the first 12 months of operation.
 
