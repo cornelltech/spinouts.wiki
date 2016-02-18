@@ -2,7 +2,7 @@ This session provides applicable tools and information to help founders understa
 
 Following the discussion, there are one-on-one Action Sessions between participating startup teams and team members from Red Antler and Version 2.0 communication. The Action Sessions are in place for teams to work one-on-one with experts to make progress on brand, design, and messaging opportunities for their startups.
 
-**Date:** March 18th, 2016
+**Date:** March 16th, 2016
 
 **Time:** 7:00pm - 9:30pm
 
