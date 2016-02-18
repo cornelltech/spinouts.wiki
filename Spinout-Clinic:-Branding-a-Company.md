@@ -4,7 +4,7 @@ Following the discussion, there are one-on-one Action Sessions between participa
 
 **Date:** March 16th, 2016
 
-**Time:** 7:00pm - 9:30pm
+**Time:** 7:00pm - 9:00pm
 
 **Location:** Cornell Tech, 3rd floor
 
