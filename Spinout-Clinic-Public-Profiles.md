@@ -1,4 +1,4 @@
-Each Spinout Clinic team must create at least three public profiles.
+Public profiles for your startup
 * [Angel List](https://angel.co/)
 * [Crunchbase](https://www.crunchbase.com/)
 * [GitHub](https://github.com/)
