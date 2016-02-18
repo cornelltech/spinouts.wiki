@@ -12,6 +12,6 @@ In addition to the panel discussion, there is an immigration breakout session le
 
 **Panelist:** Venture capital and angel investor backed Cornell Tech spin outs companies:
 
-*Rachel Mayer from [Trigger Finance](https://www.triggerfinance.com/)
-*Zafrir Schop from [Trigger Finance](https://www.triggerfinance.com/)
-*Andy Berman from [Nanit](http://www.nanit.com/)
+**Rachel Mayer from [Trigger Finance](https://www.triggerfinance.com/)
+**Zafrir Schop from [Trigger Finance](https://www.triggerfinance.com/)
+**Andy Berman from [Nanit](http://www.nanit.com/)
