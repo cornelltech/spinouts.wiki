@@ -1,6 +1,6 @@
 **Co-working space:** 12 months of co-working space in a Cornell Tech branded community, valued at $20K.
 
-**Investment Size:** $40,000
+**Investment Size:** $40,000 - $100,000
 
 **Stage:** Post-academic and pre-seed
 
