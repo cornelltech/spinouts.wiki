@@ -1,0 +1,9 @@
+This session provides applicable tools and information to help founders understand how to raise a pre-seed, seed, and Series A rounds. Teams learn the inner workings of convertible notes, key terms to expect when raising a qualified (priced) financing round, and how venture capital firms operate.
+
+Following the discussion, teams will walk through the Cornell SAFE (convertible note agreement) and a sample Series A term sheet.
+
+**Date:** April 27th, 2016
+
+**Time:** 7:00pm - 9:30pm
+
+**Location:** Cornell Tech, 3rd floor
