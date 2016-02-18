@@ -8,8 +8,8 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 - 2015.
      * Preference will be given to companies that are headquartered in New York City.
      * Preference will be given to well-balanced teams: companies that have a mix of engineers, MBAs, and individuals with domain knowledge, capable of building and iterating on the core product.
-     * Each team must have at least one full-time member who is a Cornell Tech alum.
-     * Part-time Cornell Tech co-founded teams are considered as long as there is at least one full-time Cornell Tech co-founder.
+     * Each team must have at least one full-time Cornell Tech team member.
+     * Teams with part-time Cornell Tech team members are eligible as long as there is at least one full-time Cornell Tech co-founder.
      * Cornell University faculty and staff may not be members of any team, and their participation in any company must be limited to an advisor role which does not involve any Cornell IP.
      * The judging panel reserves the right to disqualify any entry.
      * All teams will be evaluated on specific qualitative evaluation criteria. See summary below and scoring rubric [here](https://docs.google.com/spreadsheets/d/17w0b2lwN8TMSul6Wd5fvhCkwFRjqW2HBaECQILCuQvY/edit#gid=1929923996):
