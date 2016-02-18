@@ -2,7 +2,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
 
 * **Application process**
      * Fully complete the official application and submit the application before the deadline.
-     * Pitch/demo during the final Startup Studio Sprint.
+     * The committee will review all applications and invite select teams to pitch for a Startup Award.
 
 * **Criteria** 
      * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 - 2015.
