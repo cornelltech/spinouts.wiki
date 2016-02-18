@@ -12,7 +12,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Teams with part-time Cornell Tech team members are eligible as long as there is at least one full-time Cornell Tech team member.
      * If Cornell Tech faculty and staff plan to participate on the team in any way, then this information must be disclosed and discussed in the application.
      * If any Cornell IP is involved, then this information must be disclosed and discussed in the application.
-     * The judging panel reserves the right to disqualify any entry.
+     * The committee reserves the right to disqualify any entry.
      * All teams will be evaluated on specific qualitative evaluation criteria. See summary below and scoring rubric [here](https://docs.google.com/spreadsheets/d/17w0b2lwN8TMSul6Wd5fvhCkwFRjqW2HBaECQILCuQvY/edit#gid=1929923996):
           * **Impact** - the value and influence that the company will have on people and/or organizations.
           * **Innovation** - invention or creative use of existing technology.
