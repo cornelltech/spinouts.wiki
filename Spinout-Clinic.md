@@ -12,6 +12,6 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **3/24/2016  @ 7pm – 9:00pm** [Session #3: Operating a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Operating-a-Company)
 
-**4/22/2016  @ 7pm – 9:00pm** [Session #4: Funding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Funding-a-Company)
+**4/27/2016  @ 7pm – 9:00pm** [Session #4: Funding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Funding-a-Company)
 
 **5/18/2016  @ 7pm – 9:00pm** [Session #5: Incorporating a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Incorporating-a-Company)
