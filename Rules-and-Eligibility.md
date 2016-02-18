@@ -7,6 +7,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
 * **Criteria** 
      * Preference will be given to teams composed of 2 to 4 people, where at least one team member is a student currently enrolled in Startup Studio at Cornell Tech or previously enrolled in 2013 - 2015.
      * Preference will be given to companies that are headquartered in New York City.
+     * Preference will be given to teams that completed the Spinout Clinic.
      * Preference will be given to well-balanced teams: companies that have a mix of engineers, MBAs, and individuals with domain knowledge, capable of building and iterating on the core product.
      * Each team must have at least one full-time Cornell Tech team member.
      * Teams with part-time Cornell Tech team members are eligible as long as there is at least one full-time Cornell Tech team member.
