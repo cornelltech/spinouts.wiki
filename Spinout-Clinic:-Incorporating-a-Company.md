@@ -4,9 +4,9 @@ Following the discussion, there are one-on-one Action Sessions between participa
 
 Prior to the session, teams are required to complete the [Spinout Clinic Legal Survey](https://docs.google.com/forms/d/1OdvPgQV5aNIT6ry5BxWFW7LTzkx-mnd8ayoNEIKperg/viewform).
 
-**Date:** May 18th, 2016
+**Date:** May 17th, 2016
 
-**Time:** 7:00pm - 9:30pm
+**Time:** 5:00pm - 7:00pm
 
 **Location:** Cornell Tech, 3rd floor
 
