@@ -4,7 +4,7 @@
 
 **Team size:** each team has up to 6 seats
 
-**Investment Threshold:** startups that raised less than $3m
+**Investment threshold:** startups that raised less than $3m
 
 **Access to the space:** startup award winners are awarded access to the space. Other Cornell Tech teams are invited to join the space based on company traction and funding.
 
