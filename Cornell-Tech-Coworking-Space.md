@@ -1,6 +1,6 @@
 **Coworking space location:** New York Times, 620 8th Avenue, New York, NY 10018, United States.
 
-**Stage:** Post-academic, pre-seed, and seed.
+**Stage:** post-academic, pre-seed, and seed.
 
 **Team size:** each team has up to 6 seats.
 
