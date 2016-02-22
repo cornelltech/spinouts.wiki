@@ -6,6 +6,6 @@
 
 **Investment threshold:** startups that raised less than $3m.
 
-**Access to the space:** startup award winners are awarded access to the space. Other Cornell Tech startups are invited to join the space based on company traction, funding, and availability.
+**Access to the space:** Startup Awards winners are awarded access to the space. Other Cornell Tech startups are invited to join the space based on company traction, funding, and availability.
 
 **Cost:** non-startup award teams are require to pay a yearly fee of 21,600 to work from the coworking space. Startup award winners have one year of free access to the space and select teams are invited to stay another year at a cost of $21,600.
