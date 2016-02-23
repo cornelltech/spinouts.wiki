@@ -8,7 +8,7 @@ Startup Award application goes live.
 Startup Award application submission deadline.
 
 **4/26/2016 - 5/4/2016** 
-Startup Award interviews.
+Committee due diligence.
 
 **5/13/2016** 
 Select teams present and demo products to top NYC VCs.
