@@ -2,7 +2,7 @@
 
 **Investment Size:** $100k ($80k of cash in 2 tranches and $20k of value for co-working space)
 
-**Stage:** Post-academic and pre-seed
+**Stage:** post-academic and pre-seed
 
 **Award Decisions:** committee-based
 
