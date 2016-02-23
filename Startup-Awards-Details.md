@@ -12,7 +12,7 @@ The awards are selected by a small committee that includes startup industry expe
 
 Startup Awards are awarded in 2 tranches. All Startup Awards winners receive the first tranche upon competition of Cornell Tech's final due diligence process. The due diligence process requires each team to provide Cornell Tech with the following information: names of full-time team members and contact information, company headquarters, proof that rights to all IP used by the company are properly assigned, final capitalization table, final vesting schedule, EIN for company's legal entity, fully executed Cornell Tech SAFE, bank wiring instructions, and completed W9 form.
 
-All Startup Awards winners are eligible to be considered for the second tranche approximately six months after receiving the first tranche. Upon receipt of the the first tranche, the committee will guide each team in establishing realistic performance milestone to hit in order to receive the second $40k tranche. The committee will evaluate each teams' performance and work with Cornell Tech to decide whether individual teams should receive an additional $40k and/or 6 more months of co-working space.
+All Startup Awards winners are eligible to be considered for the second tranche approximately six months after receiving the first tranche. Upon receipt of the the first tranche, the committee will guide each team in establishing realistic performance milestones to hit in order to receive the second $40k tranche. The committee will evaluate each teams' performance and work with Cornell Tech to decide whether individual teams should receive an additional $40k and/or 6 more months of co-working space.
 
 **Expected use of funds:** post-graduate operating expenses
 
