@@ -11,7 +11,7 @@ Startup Award application submission deadline.
 Committee due diligence.
 
 **5/13/2016** 
-Select teams present and demo products to top NYC VCs.
+Select teams present and demo products to the committee.
 
 **5/13/2016** 
 Startup Award decisions announced to winning teams
