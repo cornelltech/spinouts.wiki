@@ -14,8 +14,8 @@ Committee due diligence.
 Select teams present and demo products to the committee.
 
 **5/13/2016** 
-Startup Award decisions announced to winning teams
+Startup Award decisions announced to winning teams.
 
 **5/20/2016** 
-Startup Award recipients are acknowledged during Open Studio
+Startup Award recipients are acknowledged during Open Studio.
 
