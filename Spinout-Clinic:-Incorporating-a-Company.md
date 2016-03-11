@@ -13,3 +13,4 @@ Prior to the session, teams are required to complete the [Spinout Clinic Legal S
 **Industry Experts:** 
 * [WilmerHale](https://www.wilmerhale.com/)
 * [Wilson Sonsini](https://www.wsgr.com/WSGR/Default.aspx)
+* [Cooley](https://www.cooley.com)
