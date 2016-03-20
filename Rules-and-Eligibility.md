@@ -10,7 +10,6 @@ To receive full consideration for a Startup Award, teams must follow all the rul
      * Strong preference will be given to teams that completed the Spinout Clinic.
      * Strong preference will be given to well-balanced teams: companies that have a mix of engineers, MBAs, and individuals with domain knowledge, capable of building and iterating on the core product.
      * Each team must have at least one full-time Cornell Tech team member.
-     * Each team must have at least two full-time Tech team members.
      * Teams with part-time Cornell Tech team members are eligible as long as there is at least one full-time Cornell Tech team member and two full-time team members.
      * If Cornell Tech faculty and staff plan to participate on the team in any way, then this information must be disclosed and discussed in the application.
      * If any Cornell IP is involved, then this information must be disclosed and discussed in the application.
