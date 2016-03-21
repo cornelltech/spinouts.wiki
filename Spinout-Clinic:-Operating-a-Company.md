@@ -9,5 +9,5 @@ Following the discussion, teams build detailed financial projections that models
 **Location:** Cornell Tech, 3rd floor
 
 **Industry Experts**
-* JustWorks - 
-* TriNet - 
+* [JustWorks](https://justworks.com/) - HR, payroll, and healthcare 
+* [TriNet](http://www.trinet.com/) - HR, Payroll, benefits, risk & compliance
