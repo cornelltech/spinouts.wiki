@@ -1,4 +1,4 @@
-This session provides applicable tools and information to help founders understand how to operate their company. Teams can expect to participate in Action Sessions that discuss managing burn rates during the first year of operation, establishing advisory boards, reporting traction, using collaboration tools, and HR compliance.
+This session provides applicable tools and information to help founders understand how to operate their company. Teams can expect to participate in Action Sessions that discuss managing burn rates during the first year of operation, establishing advisory boards, reporting traction, using collaboration tools, and HR compliance: payroll, 1099 workers, providing insurance, terminating employees, and more.
 
 Following the discussion, teams build detailed financial projections that models two years of operation for their startup, which includes closing pre-seed and seed financing rounds. Financial model templates are provided during the session.
 
