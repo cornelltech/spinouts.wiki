@@ -4,6 +4,10 @@ Following the discussion, teams build detailed financial projections that models
 
 **Date:** March 24th, 2016
 
-**Time:** 7:00pm - 9:00pm
+**Time:** 4:00pm - 5:30pm
 
 **Location:** Cornell Tech, 3rd floor
+
+**Industry Experts**
+* JustWorks - 
+* TriNet - 
