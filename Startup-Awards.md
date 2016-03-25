@@ -5,4 +5,4 @@ Teams are awarded investment capital and up to one year of coworking space. Star
 * [Specific award details](https://github.com/cornelltech/Startup-Resources/wiki/Startup-Awards-Details)
 * [Rules and eligibility](https://github.com/cornelltech/Startup-Resources/wiki/Rules-and-Eligibility)
 * [Important dates](https://github.com/cornelltech/Startup-Resources/wiki/Important-Startup-Award-Dates)
-* Request an Application (coming soon)
+* [Click here for the Startup Award application](https://docs.google.com/forms/d/1o8Wp2SynULQdTV0KrFpGVESbhiH6xi_krUKRFUyEZrM/viewform?edit_requested=true)
