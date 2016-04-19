@@ -10,12 +10,12 @@ Startup Award application submission deadline.
 **4/26/2016 - 5/4/2016** 
 Committee due diligence.
 
-**5/13/2016** 
+**5/10/2016** 
 Select teams present and demo products to the committee.
 
-**5/13/2016** 
+**5/11/2016** 
 Startup Award decisions announced to winning teams.
 
 **5/20/2016** 
-Startup Award recipients are acknowledged during Open Studio.
+Startup Award recipients are acknowledged and present during Open Studio.
 
