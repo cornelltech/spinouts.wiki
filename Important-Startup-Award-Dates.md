@@ -7,8 +7,8 @@ Startup Award application goes live.
 **4/20/2016** 
 Startup Award application submission deadline.
 
-**4/26/2016 - 5/4/2016** 
-Committee due diligence.
+**4/25/2016 - 5/2/2016** 
+Committee due diligence and per-screening.
 
 **5/10/2016** 
 Select teams present and demo products to the committee.
