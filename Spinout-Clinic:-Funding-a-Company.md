@@ -4,6 +4,6 @@ Additionally, teams will walk through the Cornell Tech SAFE (Simple Agreement fo
 
 **Date:** April 27th, 2016
 
-**Time:** 7:00pm - 9:30pm
+**Time:** 7:00pm - 9:00pm
 
 **Location:** Cornell Tech, 3rd floor
