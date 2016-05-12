@@ -2,7 +2,7 @@ This session provides applicable tools and information to help founders prepare 
 
 Following the discussion, there are one-on-one Action Sessions between participating startup teams and team members from different law firms. The Action Sessions are in place for teams to work one-on-one with experts to make progress on plans for incorporation and other specific legal inquiries. Each participating law firm will offer participating teams startup discount packages should a team decide to use the law firm as their counsel in the future.
 
-Prior to the session, teams are required to complete the [Spinout Clinic Legal Survey](https://docs.google.com/forms/d/1OdvPgQV5aNIT6ry5BxWFW7LTzkx-mnd8ayoNEIKperg/viewform).
+Prior to the session, teams are required to complete the [Spinout Clinic Legal Survey](https://docs.google.com/forms/d/1EXxBPyWHR0CsDSw5yfWwg2rfxbRO8z7HHExgfYr_6zM/viewform).
 
 **Date:** May 17th, 2016
 
