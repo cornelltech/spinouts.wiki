@@ -1,0 +1,10 @@
+**International students, you can co-found US companies**
+Building a startup company is inherently uncertain and risky, and layering immigration hurdles on top of entrepreneurial risks can be intermediating. However, international students **CAN** co-found a US company, spinout of Cornell Tech, and build that company in the United States. Cornell Tech has already produced success US-based startup companies co-founded by international students (e.g. Trigger Finance and Uru). If you are an international looking to spin out a startup at Cornell Tech or US students looking to co-found your company with an international, then this is a resource that will help you navigate the process. Below are the key steps and information you need to know get get started as you plan to co-found and spin out your company.
+
+**#1 applying for OPT is the best option and first step**
+
+F-1/OPT Optional Practical Training enables you to co-found a startup in the US and build that company for 3 years after graduation for students pursuing STEM degrees and 1 year for non-STEM (i.e. MBAs and LLMs). It is not required that you form your company with a US co-founder. Also, there is no salary requirement. Your startup must be directly related to your major area of study at Cornell Tech. For instance, you Startup Studio project would definitely qualify.
+
+How does the 3 year maximum possible work authorization work: An F-1 or J-1 student may be authorized for up to 12 months of OPT. An F-1 or J-1 student with a qualifying Science, Technology, Engineering or Mathematics (STEM) degree may apply for a 24-month extension of their post-completion OPT.
+
+We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).
