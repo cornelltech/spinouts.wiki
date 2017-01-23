@@ -8,3 +8,10 @@ F-1/OPT Optional Practical Training enables you to co-found a startup in the US 
 How does the 3 year maximum possible work authorization work: An F-1 or J-1 student may be authorized for up to 12 months of OPT. An F-1 or J-1 student with a qualifying Science, Technology, Engineering or Mathematics (STEM) degree may apply for a 24-month extension of their post-completion OPT.
 
 We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).
+
+Below is a table to illustrates your qualifications based on degree program.
+
+Degree | OPT 12 months | OPT 24 month extension 
+--- | --- | ---
+CS | yes | yes
+CS | yes | **no**
