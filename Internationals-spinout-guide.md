@@ -3,8 +3,8 @@ Building a startup company is inherently uncertain and risky, and layering immig
 
 1. [Apply for OPT](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#1-applying-for-opt-is-the-best-option-and-first-step)
 2. [Setup E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
-3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
-
+3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#3-what-happens-after-the-3-years-of-opt-are-completed-or-1-year-for-mbas-and-other-non-stem-programs)
+4. [What happens if my company gets acquired or shuts down]()
 
 ## **#1 applying for OPT is the best option and first step**
 
@@ -38,3 +38,9 @@ For STEM students, you have three years after graduation to make a strong case f
 2. **Pursue a green card**, which is difficult obtain. It could take a long time, over 6 months to 1 year+; and there is a lottery for some countries.
 
 3. **H1-B Specialty Occupation** very difficult to obtain and you should consider this option if you are planning to work for a large company.
+
+## **#4 What happens if my company gets acquired or shuts down**
+
+If the case of **acquisition**, negotiate with the acquirer to support your O1, green card, or H1 B status. The acquirer should have lawyers who will help with the process. However, consider getting an immigration specialist involved during the negotiation and ask the acquirer to assume cover the legal fees.
+
+If your company **shuts down**, consider working for a large company to get a H1-B or go back to school to give you time to figure out your next steps. You will have 3 months to be unemployed before you have to leave.
