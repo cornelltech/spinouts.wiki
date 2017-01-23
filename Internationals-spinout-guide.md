@@ -53,7 +53,7 @@ If the case of **acquisition**, negotiate with the acquirer to support your O1, 
 
 If your company **shuts down**, consider working for a large company to get a H1-B or go back to school to give you time to figure out your next steps. You will have 3 months to be unemployed before you have to leave.
 
-## ***Mistakes to avoid**
+## **Mistakes to avoid**
 
 * Don’t let a job offer that includes an H1-B or green card promises stop you from pursuing your entrepreneurial goals. 
 
@@ -64,3 +64,9 @@ If your company **shuts down**, consider working for a large company to get a H1
 * Timing (Check your VISA to see if you have to go back to get it renewed)
 
 * **3 years is a lot of time, just go for it.**
+
+## **Resources**
+* [Immigration process](https://www.uscis.gov/sites/default/files/USCIS/About%20Us/EIR/EIR-SlideShow/PathwaysFinal.html)
+* [USCIS Entrepreneur Visa Guide](https://www.uscis.gov/eir/visa-guide/entrepreneur-visa-guide)
+* [Co-founding a US company without a US co-founder](https://www.activefilings.com/incorporation-services/international-plan/faqs/)
+* [O-1 Visa](https://www.uscis.gov/working-united-states/temporary-workers/o-1-visa-individuals-extraordinary-ability-or-achievement)
