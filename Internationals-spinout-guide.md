@@ -9,8 +9,6 @@ How does the 3 year maximum possible work authorization work: An F-1 or J-1 stud
 
 We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. When you are ready, you can reach out to Sarah Hilsman, Associate Director at Cornell International Office. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. **Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).**
 
-
-
 Below is a table to illustrates your qualifications based on degree program.
 
 Degree program | OPT 12 months | OPT 24 month extension 
@@ -26,4 +24,10 @@ LLM | yes | **no**
 
 During the first year of running your company, set up an E-Verify account with the government. E-Verify allows businesses to determine the eligibility of their employees to work in the United States.  You will be required to have an E-Verify account to get the 24 month extension. **Setup your E-verify account [here](https://www.uscis.gov/e-verify/e-verify-enrollment-page).**
 
+**#3 What happens after the 3 years of OPT are completed? (or 1 year for MBAs and other non-STEM programs)**
 
+For STEM students, you have three years after graduation to make a strong case for yourself to remain an entrepreneur in the US. For non-STEM students, you have one year. Once you start looking into post OPT options, you will want to work closely with a lawyer to determine your next steps based on your specific circumstance. Below is a recommended path to continue building your company after you've exhausted OPT.
+
+1. **Apply for the O1 visa**, which is a classification for non-immigrant temporary worker with extraordinary ability and achievement. Proving this is not as difficult as it sounds. During while you're building your company, it is important to receive awards (e.g. Startup Awards qualifies), gain media attention, create thought leadership, secure institutional investors, speak at conferences, and get reference letters from 15 US citizens who can speak to your work. This classification can be extended without limits every 5 years. You will be able to secure this classification in 2 - 3 months if you have a strong case. For MBAs and non-STEM degree students, consider pursing soon after you obtain OPT.
+
+2. Pursue a green card, which is very difficult hard to get. It could take a long time, over 6 months - 1 year+; and there is a lottery for some countries.
