@@ -11,7 +11,7 @@ We recommend that you start this process when you are sure that you want to spin
 
 Below is a table to illustrates your qualifications based on degree program.
 
-Degree | OPT 12 months | OPT 24 month extension 
+Degree program | OPT 12 months | OPT 24 month extension 
 --- | --- | ---
 CS | yes | yes
 MBA | yes | **no**
