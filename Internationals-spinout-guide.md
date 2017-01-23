@@ -2,7 +2,8 @@
 Building a startup company is inherently uncertain and risky, and layering immigration hurdles on top of entrepreneurial risks can be intermediating. However, international students **CAN** co-found a US company, spinout of Cornell Tech, and build that company in the United States. Cornell Tech has already produced success US-based startup companies co-founded by international students (e.g. Trigger Finance and Uru). If you are an international looking to spin out a startup at Cornell Tech or US students looking to co-found your company with an international, then this is a resource that will help you navigate the process. Below are the key steps and information you need to know get get started as you plan to co-found and spin out your company.
 
 1. [Apply for OPT](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#1-applying-for-opt-is-the-best-option-and-first-step)
-2. 
+2. [Setup E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
+3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
 
 
 ## **#1 applying for OPT is the best option and first step**
