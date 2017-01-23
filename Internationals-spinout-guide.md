@@ -4,7 +4,7 @@ Building a startup company is inherently uncertain and risky, and layering immig
 1. [Apply for OPT](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#1-applying-for-opt-is-the-best-option-and-first-step)
 2. [Setup E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
 3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#3-what-happens-after-the-3-years-of-opt-are-completed-or-1-year-for-mbas-and-other-non-stem-programs)
-4. [What happens if my company gets acquired or shuts down]()
+4. [What happens during acquisition or shutdown?](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#4-what-happens-if-my-company-gets-acquired-or-shuts-down)
 
 ## **#1 applying for OPT is the best option and first step**
 
