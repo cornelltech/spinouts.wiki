@@ -7,7 +7,9 @@ F-1/OPT Optional Practical Training enables you to co-found a startup in the US 
 
 How does the 3 year maximum possible work authorization work: An F-1 or J-1 student may be authorized for up to 12 months of OPT. An F-1 or J-1 student with a qualifying Science, Technology, Engineering or Mathematics (STEM) degree may apply for a 24-month extension of their post-completion OPT.
 
-We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).
+We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. When you are ready, you can reach out to Sarah Hilsman, Associate Director at Cornell International Office. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. **Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).**
+
+
 
 Below is a table to illustrates your qualifications based on degree program.
 
@@ -19,3 +21,6 @@ Health Tech | yes | yes
 Connective Media | yes | yes
 Operations Research | yes | yes
 LLM | yes | **no**
+
+**#2 Setup your E-verify account**
+During the first year of running your company, set up an E-Verify account with the government. E-Verify allows businesses to determine the eligibility of their employees to work in the United States.  You will be required to have an E-Verify account to get the 24 month extension. **Setup your E-verify account [here](https://www.uscis.gov/e-verify/e-verify-enrollment-page).**
