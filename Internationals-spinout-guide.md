@@ -14,4 +14,8 @@ Below is a table to illustrates your qualifications based on degree program.
 Degree | OPT 12 months | OPT 24 month extension 
 --- | --- | ---
 CS | yes | yes
-CS | yes | **no**
+MBA | yes | **no**
+Health Tech | yes | yes
+Connective Media | yes | yes
+Operations Research | yes | yes
+LLM | yes | **no**
