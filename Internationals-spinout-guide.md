@@ -1,10 +1,18 @@
 # **International students, you can co-found US companies**
-Building a startup company is inherently uncertain and risky, and layering immigration hurdles on top of entrepreneurial risks can be intermediating. However, international students **CAN** co-found a US company, spinout of Cornell Tech, and build that company in the United States. Cornell Tech has already produced success US-based startup companies co-founded by international students (e.g. Trigger Finance and Uru). If you are an international looking to spin out a startup at Cornell Tech or US students looking to co-found your company with an international, then this is a resource that will help you navigate the process. Below are the key steps and information you need to know get get started as you plan to co-found and spin out your company.
+Building a startup company is inherently uncertain and risky, and layering immigration hurdles on top of entrepreneurial risks can be intermediating. However, international students **CAN** co-found a US company, spinout of Cornell Tech, and build that company in the United States. Cornell Tech has already produced success US-based startup companies co-founded by international students (e.g. Trigger Finance and Uru). If you are an international looking to spin out a startup at Cornell Tech or US students looking to co-found your company with an international, then this is a resource that will help you navigate the process.
+
+Below are 4 actionable steps and information you need to know get your process started.
 
 1. [Apply for OPT](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#1-applying-for-opt-is-the-best-option-and-first-step)
 2. [Setup E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
 3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#3-what-happens-after-the-3-years-of-opt-are-completed-or-1-year-for-mbas-and-other-non-stem-programs)
 4. [What happens during acquisition or shutdown?](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#4-what-happens-if-my-company-gets-acquired-or-shuts-down)
+
+
+Other helpful information
+
+1. [Mistakes to avoid]()
+
 
 ## **#1 applying for OPT is the best option and first step**
 
@@ -44,3 +52,15 @@ For STEM students, you have three years after graduation to make a strong case f
 If the case of **acquisition**, negotiate with the acquirer to support your O1, green card, or H1 B status. The acquirer should have lawyers who will help with the process. However, consider getting an immigration specialist involved during the negotiation and ask the acquirer to assume cover the legal fees.
 
 If your company **shuts down**, consider working for a large company to get a H1-B or go back to school to give you time to figure out your next steps. You will have 3 months to be unemployed before you have to leave.
+
+## ***Mistakes to avoid**
+
+* Don’t let a job offer that includes an H1-B or green card promises stop you from pursuing your entrepreneurial goals. 
+
+* Don’t be afraid, this works. This risk is not as big as it seems. OPT + the extension gives you 3 years, for STEM students. Don’t be worried about getting deported, just start the process.
+
+* When you are on OPT, the system assumes you are going to leave the country at some point, so switching from OPT to a green card hurts your OPT status. The best strategy is to first obtain OPT and the extension, then go for O1, green card, or H1-B
+
+* Timing (Check your VISA to see if you have to go back to get it renewed)
+
+* **3 years is a lot of time, just go for it.**
