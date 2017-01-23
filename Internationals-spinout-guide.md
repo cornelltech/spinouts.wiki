@@ -23,4 +23,7 @@ Operations Research | yes | yes
 LLM | yes | **no**
 
 **#2 Setup your E-verify account**
+
 During the first year of running your company, set up an E-Verify account with the government. E-Verify allows businesses to determine the eligibility of their employees to work in the United States.  You will be required to have an E-Verify account to get the 24 month extension. **Setup your E-verify account [here](https://www.uscis.gov/e-verify/e-verify-enrollment-page).**
+
+
