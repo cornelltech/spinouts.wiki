@@ -12,7 +12,7 @@ Below are 4 actionable steps and information you need to know get your process s
 Other helpful information
 
 1. [Mistakes to avoid](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#mistakes-to-avoid)
-2. [Resources]()
+2. [Resources](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#resources)
 
 ## **#1 applying for OPT is the best option and first step**
 
