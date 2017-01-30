@@ -14,6 +14,8 @@ Other helpful information
 1. [Mistakes to avoid](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#mistakes-to-avoid)
 2. [Resources](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#resources)
 
+**Note, the policies below are subject to change at any time given the changes in the federal administration, and we encourage you to speak to an immigration lawyer to discuss your strategy. We are happy to help you connect with lawyers, if you’re interested.**
+
 ## **#1 applying for OPT is the best option and first step**
 
 F-1/OPT Optional Practical Training enables you to co-found a startup in the US and build that company for 3 years after graduation for students pursuing STEM degrees and 1 year for non-STEM (e.g. MBAs and LLMs). It is not required that you form your company with a US co-founder. Also, there is no salary requirement. Your startup must be directly related to your major area of study at Cornell Tech. For instance, your Startup Studio project would definitely qualify.
