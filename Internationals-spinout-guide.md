@@ -4,7 +4,7 @@ Building a startup company is inherently uncertain and risky, and layering immig
 Below are 4 actionable steps and information you need to know get your process started.
 
 1. [Apply for OPT](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#1-applying-for-opt-is-the-best-option-and-first-step)
-2. [Setup E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
+2. [Setup an E-Verify account](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#2-setup-your-e-verify-account)
 3. [After your OPT is finished](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#3-what-happens-after-the-3-years-of-opt-are-completed-or-1-year-for-mbas-and-other-non-stem-programs)
 4. [What happens during acquisition or shutdown?](https://github.com/cornelltech/spinouts/wiki/Internationals-spinout-guide#4-what-happens-if-my-company-gets-acquired-or-shuts-down)
 
@@ -16,9 +16,9 @@ Other helpful information
 
 ## **#1 applying for OPT is the best option and first step**
 
-F-1/OPT Optional Practical Training enables you to co-found a startup in the US and build that company for 3 years after graduation for students pursuing STEM degrees and 1 year for non-STEM (i.e. MBAs and LLMs). It is not required that you form your company with a US co-founder. Also, there is no salary requirement. Your startup must be directly related to your major area of study at Cornell Tech. For instance, you Startup Studio project would definitely qualify.
+F-1/OPT Optional Practical Training enables you to co-found a startup in the US and build that company for 3 years after graduation for students pursuing STEM degrees and 1 year for non-STEM (e.g. MBAs and LLMs). It is not required that you form your company with a US co-founder. Also, there is no salary requirement. Your startup must be directly related to your major area of study at Cornell Tech. For instance, your Startup Studio project would definitely qualify.
 
-How does the 3 year maximum possible work authorization work: An F-1 or J-1 student may be authorized for up to 12 months of OPT. An F-1 or J-1 student with a qualifying Science, Technology, Engineering or Mathematics (STEM) degree may apply for a 24-month extension of their post-completion OPT.
+How does the 3 year maximum work authorization work: an F-1 or J-1 student may be authorized for up to 12 months of OPT. An F-1 or J-1 student with a qualifying Science, Technology, Engineering or Mathematics (STEM) degree may apply for a 24-month extension of their post-completion OPT.
 
 We recommend that you start this process when you are sure that you want to spin out a company, ideally a few months before you graduate. You may file up to 90 days prior to your program end-date and not later than 60 days after your program end date. When you are ready, you can reach out to Sarah Hilsman, Associate Director at Cornell International Office. For the extension, USCIS recommends that you file 90 days before the expiration of your OPT. You can expect to pay fees less than $1000. **Begin the process [here](https://www.uscis.gov/eir/visa-guide/f-1-opt-optional-practical-training/f-1-optional-practical-training-opt).**
 
