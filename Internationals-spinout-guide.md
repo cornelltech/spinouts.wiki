@@ -35,13 +35,13 @@ LLM | yes | **no**
 
 ## **#2 Setup your E-verify account**
 
-During the first year of running your company, set up an E-Verify account with the government. E-Verify allows businesses to determine the eligibility of their employees to work in the United States.  You will be required to have an E-Verify account to get the 24 month extension. **Setup your E-verify account [here](https://www.uscis.gov/e-verify/e-verify-enrollment-page).**
+During the first year of running your company, set up an E-Verify account with the government. E-Verify allows businesses to determine the eligibility of their employees to work in the United States. You will be required to have an E-Verify account to get the 24 month extension. **Setup your E-verify account [here](https://www.uscis.gov/e-verify/e-verify-enrollment-page).**
 
 ## **#3 What happens after the 3 years of OPT are completed? (or 1 year for MBAs and other non-STEM programs)**
 
 For STEM students, you have three years after graduation to make a strong case for yourself to remain an entrepreneur in the US. For non-STEM students, you have one year. Once you start looking into post OPT options, you will want to work closely with a lawyer to determine your next steps based on your specific circumstance. Below is a recommended path to continue building your company after you've exhausted OPT.
 
-1. **Apply for the O1 visa**, which is a classification for non-immigrant temporary worker with extraordinary ability and achievement. Proving this is not as difficult as it sounds. During while you're building your company, it is important to receive awards (e.g. Startup Awards qualifies), gain media attention, create thought leadership, secure institutional investors, speak at conferences, and get reference letters from 15 US citizens who can speak to your work. This classification can be extended without limits every 5 years. You will be able to secure this classification in 2 - 3 months if you have a strong case. For MBAs and non-STEM degree students, consider pursing soon after you obtain OPT.
+1. **Apply for the O1 visa**, which is a classification for non-immigrant temporary worker with extraordinary ability and achievement. Proving this is not as difficult as it sounds. While you are building your company, it is important to receive awards (e.g. Startup Awards qualifies), gain media attention, create thought leadership, secure institutional investors, speak at conferences, and get several reference letters ranging from from 8 - 10+ US citizens who can speak to your work. This classification can be extended without limits every 5 years. You will be able to secure this classification in 2 - 3 months if you have a strong case. For MBAs and non-STEM degree students, consider pursing this soon after you obtain OPT.
 
 2. **Pursue a green card**, which is difficult obtain. It could take a long time, over 6 months to 1 year+; and there is a lottery for some countries.
 
@@ -49,13 +49,13 @@ For STEM students, you have three years after graduation to make a strong case f
 
 ## **#4 What happens if my company gets acquired or shuts down**
 
-If the case of **acquisition**, negotiate with the acquirer to support your O1, green card, or H1 B status. The acquirer should have lawyers who will help with the process. However, consider getting an immigration specialist involved during the negotiation and ask the acquirer to assume cover the legal fees.
+If the case of **acquisition**, negotiate with the acquirer to support your O1, green card, or H1 B status. The acquirer should have lawyers who will help with the process. However, consider getting an immigration specialist involved during the negotiation and ask the acquirer to cover the legal fees.
 
-If your company **shuts down**, consider working for a large company to get a H1-B or go back to school to give you time to figure out your next steps. You will have 3 months to be unemployed before you have to leave.
+If your company **shuts down**, consider working for a large company to get a H1-B or go back to school to give you time to figure out your next steps. You will have 3 months to be unemployed before you have to leave the US.
 
 ## **Mistakes to avoid**
 
-* Don’t let a job offer that includes an H1-B or green card promises stop you from pursuing your entrepreneurial goals. 
+* Don’t let a job offer that includes H1-B or green card promises stop you from pursuing your entrepreneurial goals. 
 
 * Don’t be afraid, this works. This risk is not as big as it seems. OPT + the extension gives you 3 years, for STEM students. Don’t be worried about getting deported, just start the process.
 
