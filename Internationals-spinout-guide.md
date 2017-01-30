@@ -61,7 +61,7 @@ If your company **shuts down**, consider working for a large company to get a H1
 
 * Don’t be afraid, this works. This risk is not as big as it seems. OPT + the extension gives you 3 years, for STEM students. Don’t be worried about getting deported, just start the process.
 
-* When you are on OPT, the system assumes you are going to leave the country at some point, so switching from OPT to a green card hurts your OPT status. The best strategy is to first obtain OPT and the extension, then go for O1, green card, or H1-B
+* When you are on OPT, the system assumes you are going to leave the country at some point, so switching from OPT to a green card hurts your OPT status. The best strategy is to first obtain OPT followed by the OPT extension or O1 (consult your lawyer on what's best for you), and then go for a green card or H1-B.
 
 * Timing (Check your VISA to see if you have to go back to get it renewed)
 
