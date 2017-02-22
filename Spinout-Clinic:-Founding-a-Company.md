@@ -4,14 +4,12 @@ Following the Startup Awards discussion, there is a panel discussion with succes
 
 In addition to the panel discussion, there is an immigration breakout session led by a Cornell Tech international alumni who successfully navigated founding a company in the US post graduation.
 
-**Date:** March 2nd, 2016
+**Panelists:** Venture capital and angel investor backed Cornell Tech spin outs companies:
 
-**Time:** 7:00pm - 9:00pm
-
-**Location:** Cornell Tech, 3rd floor
-
-**Panelist:** Venture capital and angel investor backed Cornell Tech spin outs companies:
-
-* Rachel Mayer from [Trigger Finance](https://www.triggerfinance.com/)
-* Zafrir Schop from [Trigger Finance](https://www.triggerfinance.com/)
+* Adrian Soghoian from [Trigger Finance](https://www.triggerfinance.com/)
+* Brunno Attorre from [Uru](http://uruvideo.com/)
 * Andy Berman from [Nanit](http://www.nanit.com/)
+
+**Panelists:** International students can co-found a US company:
+* Zafrir Schop from [Trigger Finance](https://www.triggerfinance.com/)
+* Brunno Attorre from [Uru](http://uruvideo.com/)
