@@ -4,13 +4,5 @@ Following the discussion, there are one-on-one Action Sessions between participa
 
 **Sign-up for for an Action Session by completing this [survey](https://docs.google.com/forms/d/1eSOwUIHELOptpmvi_07JwOpDC4HpNQXbMvAUmwNvr6w/viewform?edit_requested=true)**
 
-**Date:** March 16th, 2016
 
-**Time:** 7:00pm - 9:30pm
-
-**Location:** Cornell Tech, 3rd floor
-
-**Industry Experts:** 
-* [Red Antler](http://redantler.com/) - brand and design agency
-* [Version 2.0](http://v2comms.com/) - PR and digital communications agency
-* [Frog Design](http://www.frogdesign.com/) - user experience design
+**Industry Experts: TBA** 
