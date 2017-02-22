@@ -4,13 +4,4 @@ Following the discussion, there are one-on-one Action Sessions between participa
 
 Prior to the session, teams are required to complete the [Spinout Clinic Legal Survey](https://docs.google.com/forms/d/1EXxBPyWHR0CsDSw5yfWwg2rfxbRO8z7HHExgfYr_6zM/viewform).
 
-**Date:** May 17th, 2016
-
-**Time:** 5:00pm - 7:00pm
-
-**Location:** Cornell Tech, 3rd floor
-
-**Industry Experts:** 
-* [WilmerHale](https://www.wilmerhale.com/)
-* [Wilson Sonsini](https://www.wsgr.com/WSGR/Default.aspx)
-* [Cooley](https://www.cooley.com)
+**Industry Experts: TBA** 
