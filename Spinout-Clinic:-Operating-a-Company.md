@@ -2,12 +2,4 @@ This session provides applicable tools and information to help founders understa
 
 Following the discussion, teams build detailed financial projections that models two years of operation for their startup, which includes closing pre-seed and seed financing rounds. Financial model templates are provided during the session.
 
-**Date:** March 24th, 2016
-
-**Time:** 4:00pm - 5:30pm
-
-**Location:** Cornell Tech, 3rd floor
-
-**Industry Experts**
-* [JustWorks](https://justworks.com/) - HR, payroll, and healthcare 
-* [TriNet](http://www.trinet.com/) - HR, Payroll, benefits, risk & compliance
+**Industry Experts: TBA**
