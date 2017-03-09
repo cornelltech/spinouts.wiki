@@ -2,7 +2,7 @@ This session provides applicable tools and information to help founders understa
 
 Following the discussion, there are one-on-one Action Sessions between participating startup teams and team members from Red Antler and Version 2.0 communication. The Action Sessions are in place for teams that want to work one-on-one with experts to make progress on brand, design, and messaging for their startups.
 
-**Sign-up for for an Action Session by completing this [survey](https://docs.google.com/forms/d/1eSOwUIHELOptpmvi_07JwOpDC4HpNQXbMvAUmwNvr6w/viewform?edit_requested=true)**
+**Sign-up for for an Action Session by completing this [survey](https://docs.google.com/forms/d/e/1FAIpQLSdaLK75IJbgWSwQxSa3EP8xrPfAnCDssmUtiHtJrsnekKw1BA/viewform)**
 
 
 **Industry Experts: TBA** 
