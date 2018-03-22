@@ -1,21 +1,19 @@
-**TBA** 
-Startup Awards Overview and [Founding a Company panel led by prior Startup Award winners](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Founding-a-Company)
+**3/29/2018** 
+Startup Awards Overview
 
-**TBA** 
+**4/30/2018** 
 Startup Award application goes live.
 
-**TBA** 
+**5/7/2018** 
 Startup Award application submission deadline.
 
-**TBA** 
-Committee due diligence and per-screening.
+**5/8/2018 - 5/13/2018** 
+Committee due diligence and pre-screening.
 
-**TBA** 
-Select teams present and demo products to the committee.
+**5/15/2018** 
+Announce the teams to present and demo products during Open Studio.
 
-**TBA** 
-Startup Award decisions announced to winning teams.
+**5/18/2018** 
+Startup Award competition and winners announced at Open Studio.
 
-**TBA** 
-Startup Award recipients are acknowledged and present during Open Studio.
 
