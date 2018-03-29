@@ -8,7 +8,7 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **3/29/2018  @ 6pm – 7:30pm in Bloomberg Auditorium** Session #1: Startup Awards and Spinout Clinics Kick-off
 
-**4/10/2018  @ 6pm – 7:30pm in Studio 141** [Session #2: Founding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Founding-a-Company)
+**4/13/2018  @ 6pm – 7:30pm in Studio 141** [Session #2: Founding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Founding-a-Company)
 
 **4/19/2018  @ 6pm – 8:00pm in Studio 141** [Session #3: Incorporating a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Incorporating-a-Company)
 
