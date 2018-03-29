@@ -11,7 +11,7 @@ Startup Award application submission deadline.
 Committee due diligence and pre-screening.
 
 **5/15/2018** 
-Announce the teams to present and demo products during Open Studio.
+Practice pitch with real VCs.
 
 **5/18/2018** 
 Startup Award competition and winners announced at Open Studio.
