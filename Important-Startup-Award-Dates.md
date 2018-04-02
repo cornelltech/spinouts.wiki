@@ -4,7 +4,7 @@ Startup Awards Overview
 **4/20/2018** 
 Startup Award application goes live.
 
-**5/7/2018** 
+**5/2/2018** 
 Startup Award application submission deadline.
 
 **5/8/2018 - 5/13/2018** 
