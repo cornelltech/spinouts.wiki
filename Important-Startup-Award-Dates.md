@@ -1,7 +1,7 @@
 **3/29/2018** 
 Startup Awards Overview
 
-**4/30/2018** 
+**4/20/2018** 
 Startup Award application goes live.
 
 **5/7/2018** 
