@@ -7,7 +7,7 @@ Startup Awards Applications opens @8:00p
 **Apr 23, 2019** 
 Startup Awards Applications closes @11:59p
 
-**Apr 23, 2019** 
+**Apr 24, 2019** 
 Committee due diligence and pre-screening begins
 
 **Apr 30, 2019** 
