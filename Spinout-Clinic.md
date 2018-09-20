@@ -6,14 +6,14 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **See detailed session descriptions by clicking the links below.**
 
-**Nov 8, 18:  Spinout Clinic Zero @ 6pm – 7:30pm in Bloomberg Auditorium**
+**Nov 8, 18:**  Spinout Clinic Zero @6pm – 7:30pm in Bloomberg Auditorium
 
-**Mar 7, 2019:  Spinout Clinic #1:** Kick-off @ 6pm – 7:30pm in Tata 141
+**Mar 7, 2019:  Spinout Clinic #1:** Kick-off @6pm – 7:30pm in Tata 141
 
-**Mar 28, 2019:  Spinout Clinic #2:** Founding a Company @ 6pm – 7:30pm in Tata 141
+**Mar 28, 2019:  Spinout Clinic #2:** Founding a Company @6pm – 7:30pm in Tata 141
 
-**Apr 11, 2019:  Spinout Clinic #3:** Incorporating a Company @ 6pm – 7:30pm in Tata 141
+**Apr 11, 2019:  Spinout Clinic #3:** Incorporating a Company @6pm – 7:30pm in Tata 141
 
 **Apr 18, 2019:  Spinout Clinic #4:** Operating a Company @ 6pm – 7:30pm in Tata 141
 
-**May 7, 2019:  Spinout Clinic #5: Funding a Company + Startup Awards finalist announced @ 6pm – 7:30pm in Tata 141**
+**May 7, 2019:  Spinout Clinic #5:** Funding a Company + Startup Awards finalist announced @ 6pm – 7:30pm in Tata 141
