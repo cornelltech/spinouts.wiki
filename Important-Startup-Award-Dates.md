@@ -1,19 +1,19 @@
-**3/29/2018** 
-Startup Awards Overview
+**Mar 7, 2019** 
+Startup Awards Overview @6:15p – 7:30p in Bloomberg Auditorium
 
-**4/20/2018** 
-Startup Award application goes live.
+**Mar 19, 2019** 
+Startup Awards Applications opens @8:00p
 
-**5/2/2018** 
-Startup Award application submission deadline.
+**Apr 23, 2019** 
+Startup Awards Applications closes @11:59p
 
-**5/8/2018 - 5/13/2018** 
-Committee due diligence and pre-screening.
+**Apr 23, 2019** 
+Committee due diligence and pre-screening begins
 
-**5/15/2018** 
-Practice pitch with real VCs.
+**Apr 30, 2019** 
+VC Day 2, voting for finalists with VC panel, _all teams wishing to compete for the Startup Awards must pitch_
 
-**5/18/2018** 
-Startup Award competition and winners announced at Open Studio.
+** May 7, 2019** Startup Awards finalist announced
 
-
+**May 17, 2019** 
+Startup Award competition at Open Studio.
