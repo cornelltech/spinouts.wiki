@@ -6,7 +6,7 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **See detailed session descriptions by clicking the links below.**
 
-**Nov 8, 18:**  Spinout Clinic Zero @6:15pm – 7:30pm in Bloomberg Auditorium
+**Nov 8, 2018:**  Spinout Clinic Zero @6:15pm – 7:30pm in Bloomberg Auditorium
 
 **Mar 7, 2019:  Spinout Clinic #1:** Kick-off @6:15pm – 7:30pm in Bloomberg Auditorium
 
