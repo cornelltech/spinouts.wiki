@@ -6,14 +6,14 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **See detailed session descriptions by clicking the links below.**
 
-**3/29/2018  @ 6pm – 7:30pm in Bloomberg Auditorium** Session #1: Startup Awards and Spinout Clinics Kick-off. 
- [Deck](https://docs.google.com/presentation/d/1Sr6hWGHteRxuq_q-jGcFrva1iE2Vze8xWi1pVdQneOI/edit?usp=sharing)
+**Nov 8:  Spinout Clinic Zero @ 6pm – 7:30pm in Bloomberg Auditorium**
 
-**4/13/2018  @ 6pm – 7:30pm in Studio 141** [Session #2: Founding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Founding-a-Company)
+**Mar 7:  Spinout Clinic #1: Kick-off @ 6pm – 7:30pm in Tata 141**
 
-**4/19/2018  @ 6pm – 8:00pm in Studio 141** [Session #3: Incorporating a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Incorporating-a-Company)
+**Mar 28:  Spinout Clinic #2: Founding a Company @ 6pm – 7:30pm in Tata 141**
 
-**4/26/2018  @ 6pm – 7:30pm in Studio 141** [Session #4: Operating a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Operating-a-Company)
+**Apr 11:  Spinout Clinic #3: Incorporating a Company @ 6pm – 7:30pm in Tata 141**
 
-**5/15/2018  @ 5pm – 7:30pm in Studio 141** [Session #5: Funding a Company](https://github.com/cornelltech/startup-resources/wiki/Spinout-Clinic:-Funding-a-Company)
+**Apr 18:  Spinout Clinic #4: Operating a Company @ 6pm – 7:30pm in Tata 141**
 
+**May 7:  Spinout Clinic #5: Funding a Company + Startup Awards finalist announced @ 6pm – 7:30pm in Tata 141**
