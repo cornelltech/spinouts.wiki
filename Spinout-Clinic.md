@@ -8,7 +8,7 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **Nov 8, 18:**  Spinout Clinic Zero @6:15pm – 7:30pm in Bloomberg Auditorium
 
-**Mar 7, 2019:  Spinout Clinic #1:** Kick-off @6:15pm – 7:30pm in Tata 141
+**Mar 7, 2019:  Spinout Clinic #1:** Kick-off @6:15pm – 7:30pm in Bloomberg Auditorium
 
 **Mar 28, 2019:  Spinout Clinic #2:** Founding a Company @6:15pm – 7:30pm in Tata 141
 
