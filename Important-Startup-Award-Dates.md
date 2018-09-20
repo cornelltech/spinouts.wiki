@@ -13,7 +13,7 @@ Committee due diligence and pre-screening begins
 **Apr 30, 2019** 
 VC Day 2, voting for finalists with VC panel, _all teams wishing to compete for the Startup Awards must pitch_
 
-** May 7, 2019** Startup Awards finalist announced
+**May 7, 2019** Startup Awards finalist announced
 
 **May 17, 2019** 
 Startup Award competition at Open Studio.
