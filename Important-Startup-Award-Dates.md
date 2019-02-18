@@ -1,6 +1,3 @@
-**Mar 7, 2019** 
-Startup Awards Overview @6:15p – 7:30p in Bloomberg Auditorium
-
 **Mar 12, 2019** 
 Startup Awards Applications opens @8:00p
 
