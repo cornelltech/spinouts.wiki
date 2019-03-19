@@ -1,4 +1,4 @@
-**Mar 12, 2019** 
+**Mar 19, 2019** 
 Startup Awards Applications opens @8:00p
 
 **Apr 23, 2019** 
