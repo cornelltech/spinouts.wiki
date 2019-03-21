@@ -6,10 +6,10 @@ During the clinic, founders gain access to ready-to-use resources that help foun
 
 **See detailed session descriptions by clicking the links below.**
 
-**Mar 21, 2019:  Spinout Clinic #1:** Founding a Company @6:15pm – 7:30pm in Tata 141
+**Mar 21, 2019:  Spinout Clinic 1:** Founding a Company @6:15pm – 7:30pm in Tata 141
 
-**Mar 28, 2019:  Spinout Clinic #2:** Incorporating a Company @6:15pm – 7:30pm in Bloomber 161 & 165
+**Apr 18, 2019:  Spinout Clinic 2:** Operating and Selling a company @6:15pm – 7:30pm (Bloomberg 161 & 165)
 
-**Apr 18, 2019:  Spinout Clinic #3:** Operating and Selling A Company @ 6:15pm – 7:30pm in Tata 141
+**May 7, 2019:  Spinout Clinic 3:** Funding a Company + Startup Awards finalist announced @5:30pm – 7:00pm in Tata 131, 141, 151
 
-**May 7, 2019:  Spinout Clinic #4:** Funding a Company + Startup Awards finalist announced @ 5:00pm – 6:30pm in Tata 141
+**May 14, 2019: Spinout Clinic #4:** Incorporating a Company  @5:30pm – 7:00pm
