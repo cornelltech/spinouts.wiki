@@ -20,7 +20,7 @@ To receive full consideration for a Startup Award, teams must follow all the rul
           * **Product** - stage of the team's product upon spinout.
           * **Funding Potential** - likelihood the team will raise seed funding in 6 - 12 months.
 * **Limits on participation** 
-     * Any student currently or formerly enrolled in Startup Studio may participate in at most one entry per year.
+     * Any student currently or formerly enrolled in Studio may participate in at most one entry per year.
 
 * **Product and IP**
      * Entries must be the original work of entrants, and entrants must have rights to use the corresponding IP.
